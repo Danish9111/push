@@ -3,6 +3,7 @@
 // This enables autocomplete, go to definition, etc.
 
 // Setup type definitions for built-in Supabase Runtime APIs
+import { verify } from "https://deno.land/x/djwt@v2.7/mod.ts";
 
 console.log("Hello from Functions!")
 
